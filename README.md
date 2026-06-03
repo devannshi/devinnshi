@@ -2,6 +2,12 @@
 
 Small React application for the hospital equipment enrichment challenge.
 
+## Submission Contents
+
+- `enriched.csv` at the repository root
+- Full React source code and enrichment scripts
+- Demo video: [Google Drive walkthrough](https://drive.google.com/file/d/1Mfr5F6b1NF808Es88JErTD3AklqOMVyg/view?usp=sharing)
+
 ## Features
 
 - Upload a CSV with `manufacturer`, `model`, and `serial number` or `serial_number`
